@@ -17,3 +17,8 @@
   color: #fff;
   cursor: pointer;
 }
+
+.button:hover,
+.button:focus {
+  background-color: #404bbf;
+}
